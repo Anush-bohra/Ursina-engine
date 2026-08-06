@@ -116,3 +116,11 @@ By completing all examples, you will understand how to:
 ## 📄 License
 
 This repository is intended for educational purposes and personal learning.
+
+---
+
+## 🎥 Demos & Previews
+
+| Physics & Collision (`11.collision.py`) | Orbit Camera Controls (`13.camera.py`) |
+| :---: | :---: |
+| ![Collision Demo](.github/assets/collision_demo.gif) | ![Orbit Camera Demo](.github/assets/orbit_camera_demo.gif) |
